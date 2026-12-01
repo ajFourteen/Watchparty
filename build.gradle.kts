@@ -76,8 +76,8 @@ dependencies {
     // @Service) und die Onion-Ring-Annotationen (ADR-027). Reine Marker ohne
     // Laufzeitverhalten, wie JSpecify -- die Durchsetzung macht ArchUnit ueber
     // jmolecules-archunit.
-    implementation("org.jmolecules:jmolecules-ddd:2.0.1")
-    implementation("org.jmolecules:jmolecules-onion-architecture:2.0.1")
+    implementation("org.jmolecules:jmolecules-ddd:2.1.0")
+    implementation("org.jmolecules:jmolecules-onion-architecture:2.1.0")
 
     // Ohne Mockito: Test Doubles werden von Hand geschrieben (ADR-025). Der
     // Ausschluss macht daraus eine Regel statt einer Absprache -- ein
